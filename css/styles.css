@@ -356,7 +356,8 @@ h1, h2, h3, h4, h5, h6 {
 .hero-bg-image {
     position: absolute;
     inset: 0;
-    background-image: url('../images/HERO.jpg');
+    background-image: url('/images/HERO.jpg');
+    background-color: #111;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
